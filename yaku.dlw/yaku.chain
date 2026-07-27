@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 282
 slug  : yaku
 seal  : 98c6089e3b58fd67a9f586c51adc6b9983d6ae3aff06b6330cf821a01b327db5
-prev  : ce59dda5b70f4c970842ef45e2465a4ffa1b70338dd0b20621b1156ffbc39159
-link  : 47f1f1efc3fa6efeb266df359ad369396cea2a2b382f30248fec5ab03e49346e
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : ba6811cfcb5f571c6b7e269f47180d02972b89c23cc633fded18b98722043e5d
+link  : a839d7239b41ede12ae8641b1056ee913eca0d7323643aa7ed8c20dccb13abe3
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
